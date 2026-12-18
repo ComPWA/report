@@ -2,7 +2,8 @@ version: 2
 
 multi-ecosystem-groups:
   lock:
-    assignees: [redeboer]
+    assignees:
+      - redeboer
     commit-message: { prefix: MAINT }
     schedule: { interval: quarterly }
 
@@ -13,7 +14,7 @@ updates:
     multi-ecosystem-group: lock
     patterns: ["*"]
   - package-ecosystem: julia
-    directory: "/"
+    directory: "/docs/019"
     labels: [⬆️ Lock]
     multi-ecosystem-group: lock
     patterns: ["*"]
@@ -23,7 +24,44 @@ updates:
     multi-ecosystem-group: lock
     patterns: ["*"]
   - package-ecosystem: uv
-    directory: "/"
+    directories:
+      - /
+      - /docs/000
+      - /docs/001
+      - /docs/002
+      - /docs/003
+      - /docs/004
+      - /docs/005
+      - /docs/006
+      - /docs/007
+      - /docs/008
+      - /docs/009
+      - /docs/010
+      - /docs/012
+      - /docs/013
+      - /docs/014
+      - /docs/015
+      - /docs/016
+      - /docs/017
+      - /docs/018
+      - /docs/020
+      - /docs/021
+      - /docs/022
+      - /docs/023
+      - /docs/024
+      - /docs/025
+      - /docs/026
+      - /docs/027
+      - /docs/028
+      - /docs/029
+      - /docs/030
+      - /docs/031
+      - /docs/032
+      - /docs/033
+      - /docs/034
+      - /docs/035
+      - /docs/036
+      - /docs/037
     labels: [⬆️ Lock]
     multi-ecosystem-group: lock
     patterns: ["*"]

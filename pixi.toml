@@ -135,16 +135,18 @@ import subprocess
 
 raise SystemExit(not all([
     subprocess.run(
-        ["uv", "lock", "--upgrade", "--directory", str(pathlib.Path(file).parent)],
+        ["uv", "lock", "--upgrade", "--directory", str(path.parent)]
+        if path.name == "pyproject.toml"
+        else ["uv", "lock", "--upgrade", "--script", str(path.with_suffix(""))],
         check=False,
     ).returncode == 0
-    for file in subprocess.run(
+    for path in map(pathlib.Path, subprocess.run(
         ["git", "ls-files"],
         check=True,
         capture_output=True,
         text=True,
-    ).stdout.splitlines()
-    if pathlib.Path(file).name == "pyproject.toml"
+    ).stdout.splitlines())
+    if path.name == "pyproject.toml" or path.name.endswith(".py.lock")
 ]))
 '
 """
