@@ -299,6 +299,7 @@ possibly-missing-import = "warn"
 possibly-unresolved-reference = "warn"
 
 [tool.ty.src]
+include = [".", ".github"]
 exclude = ["docs/019/index.ipynb"]
 
 [tool.ty.terminal]
