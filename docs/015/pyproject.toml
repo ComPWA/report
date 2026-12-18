@@ -13,11 +13,11 @@ preview = true
 [tool.ruff.lint]
 ignore = [
     "ANN00",
-    "missing-return-type-public-function",
+    "missing-return-annotation-for-public-function",
     "missing-trailing-comma",
     "missing-copyright-notice",
     "D",
-    "boolean-type-hint-positional-argument",
+    "boolean-annotated-positional-parameter",
     "single-line-implicit-string-concatenation",
 ]
 select = ["ALL"]

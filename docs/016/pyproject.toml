@@ -17,7 +17,7 @@ preview = true
 ignore = [
     "ANN00",
     "ANN20",
-    "unused-method-argument",
+    "unused-method-parameter",
     "unnecessary-collection-call",
     "missing-trailing-comma",
     "missing-copyright-notice",

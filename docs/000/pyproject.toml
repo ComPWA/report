@@ -14,8 +14,8 @@ preview = true
 
 [tool.ruff.lint]
 ignore = [
-    "missing-type-function-argument",
-    "missing-return-type-public-function",
+    "unannotated-parameter",
+    "missing-return-annotation-for-public-function",
     "missing-trailing-comma",
     "missing-copyright-notice",
     "D",

@@ -31,8 +31,8 @@ ignore = [
     "single-line-implicit-string-concatenation",
     "non-lowercase-variable-in-function",
     "non-ascii-name",
-    "too-many-arguments",
-    "too-many-positional-arguments",
+    "too-many-parameters",
+    "too-many-positional-parameters",
     "assert",
     "TC00",
 ]

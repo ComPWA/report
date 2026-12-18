@@ -19,7 +19,7 @@ preview = true
 ignore = [
     "ANN00",
     "ANN20",
-    "unused-method-argument",
+    "unused-method-parameter",
     "missing-trailing-comma",
     "missing-copyright-notice",
     "D",
@@ -29,8 +29,8 @@ ignore = [
     "N80",
     "mixed-case-variable-in-global-scope",
     "global-statement",
-    "missing-f-string-syntax",
-    "suspicious-eval-usage",
+    "possibly-missing-f-string-prefix",
+    "eval",
     "suspicious-subprocess-import",
     "subprocess-without-shell-equals-true",
 ]
