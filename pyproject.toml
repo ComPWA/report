@@ -19,9 +19,9 @@ Source = "https://github.com/ComPWA/report"
 
 [dependency-groups]
 dev = [
-    "ruff",
+    "ruff>=0.17.7",
     "sphinx-autobuild",
-    "ty",
+    "ty>=1.0.0",
     { include-group = "doc" },
     { include-group = "jupyter" },
     { include-group = "style" },
@@ -180,19 +180,20 @@ ignore = [
     "FBT",
     "PTH",
     "any-type",
-    "if-else-block-instead-of-if-exp",
-    "incorrect-blank-line-before-class",
+    "docstring-section-name-without-colon",
+    "if-else-assignment-to-same-variable",
+    "incorrect-blank-line-before-class-docstring",
     "line-too-long",
     "logging-f-string",
+    "manual-path-read",
+    "manual-path-write",
     "missing-copyright-notice",
-    "missing-dashed-underline-after-section",
-    "missing-section-name-colon",
+    "missing-docstring-section-underline",
     "missing-trailing-comma",
-    "multi-line-summary-second-line",
+    "multiline-docstring-summary-on-first-line",
     "non-empty-init-module",
     "private-member-access",
     "pytest-fixture-incorrect-parentheses-style",
-    "read-whole-file",
     "reimplemented-starmap",
     "single-line-implicit-string-concatenation",
     "undocumented-magic-method",
@@ -201,7 +202,6 @@ ignore = [
     "undocumented-public-init",
     "undocumented-public-method",
     "unspecified-encoding",
-    "write-whole-file",
 ]
 select = ["ALL"]
 task-tags = ["cspell"]
@@ -273,7 +273,7 @@ key-empty = "off"
 
 [[tool.tombi.schemas]]
 root = "tool.compwa.policy"
-path = "https://raw.githubusercontent.com/ComPWA/policy/0.10.10/compwa-policy.schema.json"
+path = "https://raw.githubusercontent.com/ComPWA/policy/0.10.11/compwa-policy.schema.json"
 include = ["pyproject.toml"]
 
 [[tool.ty.overrides]]
@@ -303,3 +303,6 @@ exclude = ["docs/019/index.ipynb"]
 
 [tool.ty.terminal]
 error-on-warning = true
+
+[tool.ty.project-manager]
+script = "uv"
