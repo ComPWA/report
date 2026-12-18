@@ -608,7 +608,7 @@ dev = [
     { name = "pytest-env" },
     { name = "python-lsp-ruff" },
     { name = "python-lsp-server" },
-    { name = "ruff" },
+    { name = "ruff", specifier = ">=0.17.7" },
     { name = "sphinx" },
     { name = "sphinx-api-relink" },
     { name = "sphinx-autobuild" },
@@ -622,7 +622,7 @@ dev = [
     { name = "sphinx-thebe" },
     { name = "sphinx-togglebutton" },
     { name = "sphinxcontrib-bibtex", specifier = ">=2" },
-    { name = "ty" },
+    { name = "ty", specifier = ">=1.0.0" },
 ]
 doc = [
     { name = "myst-nb" },
