@@ -21,14 +21,14 @@ ignore = [
     "lambda-assignment",
     "ambiguous-variable-name",
     "undefined-name",
-    "write-whole-file",
+    "manual-path-write",
     "single-line-implicit-string-concatenation",
     "non-ascii-name",
     "unspecified-encoding",
     "builtin-open",
     "assert",
-    "exec-builtin",
-    "suspicious-eval-usage",
+    "exec",
+    "eval",
 ]
 select = ["ALL"]
 

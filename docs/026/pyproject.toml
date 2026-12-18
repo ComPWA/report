@@ -22,8 +22,8 @@ ignore = [
     "late-future-import",
     "single-line-implicit-string-concatenation",
     "mixed-case-variable-in-global-scope",
-    "missing-f-string-syntax",
-    "suspicious-eval-usage",
+    "possibly-missing-f-string-prefix",
+    "eval",
 ]
 select = ["ALL"]
 

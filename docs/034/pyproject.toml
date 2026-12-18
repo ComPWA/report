@@ -14,8 +14,8 @@ preview = true
 ignore = [
     "missing-copyright-notice",
     "undocumented-public-function",
-    "incorrect-blank-line-before-class",
-    "multi-line-summary-first-line",
+    "incorrect-blank-line-before-class-docstring",
+    "multiline-docstring-summary-on-separate-line",
 ]
 select = ["ALL"]
 

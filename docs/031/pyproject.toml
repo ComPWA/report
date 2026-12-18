@@ -20,7 +20,7 @@ preview = true
 [tool.ruff.lint]
 ignore = [
     "ANN00",
-    "missing-return-type-public-function",
+    "missing-return-annotation-for-public-function",
     "missing-trailing-comma",
     "missing-copyright-notice",
     "D",
@@ -30,8 +30,8 @@ ignore = [
     "single-line-implicit-string-concatenation",
     "non-lowercase-variable-in-function",
     "non-ascii-name",
-    "too-many-arguments",
-    "too-many-positional-arguments",
+    "too-many-parameters",
+    "too-many-positional-parameters",
     "assert",
     "typing-only-third-party-import",
 ]

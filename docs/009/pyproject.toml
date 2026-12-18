@@ -16,8 +16,8 @@ preview = true
 [tool.ruff.lint]
 ignore = [
     "ANN00",
-    "missing-return-type-private-function",
-    "unused-method-argument",
+    "missing-return-annotation-for-private-function",
+    "unused-method-parameter",
     "complex-structure",
     "missing-trailing-comma",
     "missing-copyright-notice",

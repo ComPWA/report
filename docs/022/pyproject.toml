@@ -13,8 +13,8 @@ preview = true
 
 [tool.ruff.lint]
 ignore = [
-    "missing-type-function-argument",
-    "missing-return-type-public-function",
+    "unannotated-parameter",
+    "missing-return-annotation-for-public-function",
     "unnecessary-collection-call",
     "missing-trailing-comma",
     "missing-copyright-notice",
@@ -24,8 +24,8 @@ ignore = [
     "single-line-implicit-string-concatenation",
     "non-ascii-name",
     "import-private-name",
-    "too-many-arguments",
-    "too-many-positional-arguments",
+    "too-many-parameters",
+    "too-many-positional-parameters",
     "magic-value-comparison",
 ]
 select = ["ALL"]

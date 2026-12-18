@@ -15,7 +15,7 @@ repos:
       - id: check-useless-excludes
 
   - repo: https://github.com/ComPWA/policy
-    rev: 0.10.8
+    rev: 0.10.12
     hooks:
       - id: check-dev-files
 
@@ -76,7 +76,7 @@ repos:
       - id: strip-nb-whitespace
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.5
+    rev: v0.17.8
     hooks:
       - id: ruff-check
         args: [--fix]
@@ -103,19 +103,19 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/tombi-toml/tombi-pre-commit
-    rev: v1.11.3
+    rev: v1.12.0
     hooks:
       - id: tombi-format
       - id: tombi-lint
         args: [--error-on-warnings]
 
   - repo: https://github.com/ComPWA/prettier-pre-commit
-    rev: v3.10.1
+    rev: v3.10.3
     hooks:
       - id: prettier
 
   - repo: https://github.com/streetsidesoftware/cspell-cli
-    rev: v10.4.1
+    rev: v10.7.0
     hooks:
       - id: cspell
 
@@ -141,7 +141,7 @@ repos:
           )$
 
   - repo: https://github.com/astral-sh/ty-pre-commit
-    rev: v0.0.106
+    rev: v1.5.0
     hooks:
       - id: ty
         exclude: >-
@@ -151,6 +151,6 @@ repos:
         args: [--group=style, --no-default-groups]
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.9
+    rev: 0.14.0
     hooks:
       - id: uv-lock

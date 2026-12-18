@@ -14,8 +14,8 @@ preview = true
 [tool.ruff.lint]
 ignore = [
     "ANN00",
-    "missing-return-type-public-function",
-    "unused-method-argument",
+    "missing-return-annotation-for-public-function",
+    "unused-method-parameter",
     "missing-trailing-comma",
     "missing-copyright-notice",
     "D",
@@ -29,7 +29,7 @@ ignore = [
     "non-self-return-type",
     "float-equality-comparison",
     "assert",
-    "if-else-block-instead-of-if-exp",
+    "if-else-assignment-to-same-variable",
     "typing-only-standard-library-import",
     "TC00",
 ]

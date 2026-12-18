@@ -21,13 +21,13 @@ preview = true
 
 [tool.ruff.lint]
 ignore = [
-    "missing-type-args",
+    "unannotated-args",
     "ANN20",
-    "unused-function-argument",
+    "unused-function-parameter",
     "missing-trailing-comma",
     "missing-copyright-notice",
     "D",
-    "docstring-missing-returns",
+    "missing-docstring-returns-section",
     "line-too-long",
     "late-future-import",
     "future-rewritable-type-annotation",

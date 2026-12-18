@@ -18,7 +18,7 @@ ignore = [
     "single-line-implicit-string-concatenation",
     "try-except-in-loop",
     "magic-value-comparison",
-    "redefined-loop-name",
+    "redefined-for-or-with-target",
     "print",
     "TC00",
 ]
