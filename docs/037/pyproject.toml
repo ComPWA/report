@@ -5,6 +5,7 @@ requires-python = "~=3.13.0"
 dependencies = [
     "jinja2",
     "matplotlib",
+    "numpy<2.6",
     "pandas",
     "phasespace~=2.0",
     "tensorwaves[jax,phsp,tf] @ git+https://github.com/ComPWA/tensorwaves@623dc675759330509814f819fe1e18221b06bea9",
